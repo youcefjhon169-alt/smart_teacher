@@ -1,0 +1,29 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+def localProperties = new Properties()
+def localPropertiesFile = rootProject.file('local.properties')
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.withReader('UTF-8') { reader ->
+        localProperties.load(reader)
+    }
+}
+
+android {
+    // CHANGE THIS TO MATCH YOUR PROJECT NAME
+    namespace "com.example.smart_teacher" 
+    
+    compileSdk 34 // Must be 34 for modern apps
+
+    defaultConfig {
+        applicationId "com.example.smart_teacher"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0"
+    }
+    // ... rest of the file stays the same
+}

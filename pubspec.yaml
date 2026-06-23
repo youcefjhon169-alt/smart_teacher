@@ -1,0 +1,49 @@
+name: al_mou3alim_edhaki
+description: The Smart Teacher - AI Homework Assistant
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Core
+  cupertino_icons: ^1.0.6
+
+  # AI & Networking
+  http: ^1.2.0
+  google_generative_ai: ^0.4.3
+
+  # Image
+  image_picker: ^1.1.2
+
+  # Markdown rendering
+  flutter_markdown: ^0.7.3
+  markdown: ^7.2.2
+
+  # Monetization
+  google_mobile_ads: ^5.1.0
+
+  # Utilities
+  shared_preferences: ^2.2.3
+  flutter_animate: ^4.5.0
+  shimmer: ^3.0.0
+  clipboard: ^0.1.3
+  provider: ^6.1.2
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  
